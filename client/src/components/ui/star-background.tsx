@@ -45,7 +45,7 @@ export default function StarBackground() {
         geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
 
         const material = new THREE.PointsMaterial({
-            color: 0x34d399,
+            color: 0xa0a0a0,
             size: 0.003,
             sizeAttenuation: true,
             transparent: true,
@@ -111,9 +111,9 @@ export default function StarBackground() {
     return (
         <div
             ref={containerRef}
-            className="fixed inset-0 z-[-1] pointer-events-none bg-background overflow-hidden"
+            className="fixed inset-0 z-[0] pointer-events-none overflow-hidden"
         >
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(52,211,153,0.08)_0%,transparent_100%)] pointer-events-none"></div>
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(160,160,160,0.08)_0%,transparent_100%)] pointer-events-none"></div>
         </div>
     );
 }
