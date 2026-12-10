@@ -1,6 +1,7 @@
 import { useState } from "react";
 import HomeHero from "@/components/HomeHero";
 import {
+  HomeAppliedAIProjects,
   HomeSelectedWork,
   HomeExperience,
   HomeEngineering,
@@ -31,6 +32,7 @@ const Index = () => {
         <main>
           <HomeHero />
           <HomeSelectedWork />
+          <HomeAppliedAIProjects />
           <HomeExperience />
           <HomeArchitectureDevOps />
           <HomeEngineering />

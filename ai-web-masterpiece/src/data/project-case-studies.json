@@ -135,6 +135,111 @@
     "image": "/project-images/retrieval-sql-assistant.jpg"
   },
   {
+    "id": "opscanvas",
+    "title": "OpsCanvas",
+    "category": "Applied AI",
+    "summary": "AI incident triage that turns a synthetic alert into a proposed response for human review.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "Redis",
+      "Cloudflare Workers AI"
+    ],
+    "kind": "Open-source deployment",
+    "problem": "Incident responders need an initial assessment, supporting evidence and a clear place to decide the next action.",
+    "implementation": "Adapted and hosted the upstream incident workflow. Connected structured model responses, Redis-backed workflow state and per-account visibility for saved runs.",
+    "decisions": [
+      "Route triage output to a human review step before approval.",
+      "Scope incident state and audit records to the signed-in account."
+    ],
+    "flow": [
+      "Synthetic incident",
+      "AI triage",
+      "Saved incident state",
+      "Human review"
+    ],
+    "results": [
+      "Verified a live synthetic checkout incident run reached human review."
+    ],
+    "repoUrl": "https://github.com/UkejeJoseph/OpsCanvas/tree/free-provider-deployment",
+    "liveUrl": "https://joseph-opscanvas.vercel.app/",
+    "upstream": "https://github.com/AttiR/OpsCanvas",
+    "caseStudy": true
+  },
+  {
+    "id": "sourciq",
+    "title": "Sourciq",
+    "category": "Applied AI",
+    "summary": "Document retrieval with citations that let readers inspect the source behind an answer.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "Supabase",
+      "pgvector",
+      "Cloudflare Workers AI"
+    ],
+    "kind": "Open-source deployment",
+    "problem": "Engineers searching technical documentation need useful answers with references they can check.",
+    "implementation": "Adapted the retrieval app to use Supabase Postgres and pgvector, with hosted embeddings and inference. Indexed Kubernetes documentation and verified the live query pipeline.",
+    "decisions": [
+      "Keep source references attached to indexed chunks through retrieval and answer generation.",
+      "Check database, index and model configuration independently in readiness reporting."
+    ],
+    "flow": [
+      "Technical question",
+      "Vector retrieval",
+      "Answer generation",
+      "Source citations"
+    ],
+    "results": [
+      "Indexed 413 chunks from 11 documentation sources.",
+      "Verified a production query returned an answer with five source citations."
+    ],
+    "repoUrl": "https://github.com/UkejeJoseph/Sourciq/tree/free-provider-deployment",
+    "liveUrl": "https://joseph-sourciq.vercel.app/",
+    "upstream": "https://github.com/AttiR/Sourciq",
+    "caseStudy": true
+  },
+  {
+    "id": "ledgic",
+    "title": "Ledgic",
+    "category": "Applied AI",
+    "summary": "A demo invoice review workspace with structured AI extraction and human validation.",
+    "stack": [
+      "Next.js",
+      "React",
+      "Python",
+      "FastAPI",
+      "Supabase",
+      "Cloudflare Workers AI"
+    ],
+    "kind": "Open-source deployment",
+    "problem": "Accounts-payable teams need structured fields from inconsistent supplier PDFs and a way to review uncertain results.",
+    "implementation": "Adapted the app for serverless deployment, configured Supabase authentication and storage, and connected a hosted model to the invoice extraction pipeline.",
+    "decisions": [
+      "Use server-issued signed upload URLs for invoice PDFs.",
+      "Send model-extracted invoice fields to a human review step."
+    ],
+    "flow": [
+      "Invoice PDF",
+      "Signed upload",
+      "Field extraction",
+      "Invoice review"
+    ],
+    "results": [
+      "Seeded the demo with 153 synthetic invoices and verified deployed password sign-in.",
+      "Verified hosted model extraction on a sample PDF in a local test."
+    ],
+    "repoUrl": "https://github.com/UkejeJoseph/ledgic/tree/free-provider-deployment",
+    "liveUrl": "https://joseph-ledgic.vercel.app/",
+    "upstream": "https://github.com/alihdrndm/ledgic",
+    "caseStudy": true
+  },
+  {
     "id": "stablex",
     "title": "StableX - Stablecoin Wallet & Exchange",
     "category": "Blockchain",
