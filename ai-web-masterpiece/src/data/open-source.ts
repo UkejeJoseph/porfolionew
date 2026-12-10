@@ -7,9 +7,20 @@ export interface PublicProject {
   status: string;
   upstream?: string;
   license: string;
+  liveUrl?: string;
 }
 
 export const publicProjects: PublicProject[] = [
+  {
+    name: "Vectorless",
+    repo: "vectorless-engine",
+    category: "Applied AI",
+    stack: "Go / PostgreSQL / ConnectRPC",
+    description: "Structure-aware document retrieval with citations and streamed responses.",
+    status: "Upstream notices retained",
+    license: "See repository licence",
+    liveUrl: "https://vectorless-web-ten.vercel.app/",
+  },
   {
     name: "SQLDeps",
     repo: "sqldeps",

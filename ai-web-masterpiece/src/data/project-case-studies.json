@@ -240,6 +240,37 @@
     "caseStudy": true
   },
   {
+    "id": "vectorless",
+    "title": "Vectorless",
+    "category": "Applied AI",
+    "summary": "Document retrieval that follows a document's structure and returns citations with the answer.",
+    "stack": [
+      "Go",
+      "PostgreSQL",
+      "Object storage",
+      "REST",
+      "ConnectRPC"
+    ],
+    "kind": "Open-source deployment",
+    "problem": "Long documents need answers a reader can trace back to the relevant section and page.",
+    "implementation": "The retrieval engine maps documents, selects relevant sections and streams responses with references. The linked repository retains upstream notices.",
+    "decisions": [
+      "Keep source page references attached to retrieval results."
+    ],
+    "flow": [
+      "Document ingestion",
+      "Structure map",
+      "Section retrieval",
+      "Cited answer"
+    ],
+    "results": [
+      "The public site and Go source are available from the links below."
+    ],
+    "repoUrl": "https://github.com/UkejeJoseph/vectorless-engine",
+    "liveUrl": "https://vectorless-web-ten.vercel.app/",
+    "caseStudy": true
+  },
+  {
     "id": "stablex",
     "title": "StableX - Stablecoin Wallet & Exchange",
     "category": "Blockchain",

@@ -393,6 +393,16 @@ export default function EngineeringLab({
                   <span>{p.status}</span>
                   <small>{p.license}</small>
                 </div>
+                {p.liveUrl && (
+                  <a
+                    className="upstream-link"
+                    href={p.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live demo <ArrowUpRight size={13} />
+                  </a>
+                )}
                 {p.upstream && (
                   <a
                     className="upstream-link"

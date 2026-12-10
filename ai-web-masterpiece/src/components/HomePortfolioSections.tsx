@@ -283,32 +283,21 @@ export function HomeAppliedAIProjects() {
         <div className="home-section-head">
           <h2 id="applied-ai-heading">Applied AI projects</h2>
         </div>
-        <p className="section-intro">
-          Open-source apps I adapted, integrated and deployed. Each case study
-          credits the original project.
-        </p>
-        <div className="repo-grid">
-          {demos.map((project) => (
-            <article className="repo-card" key={project.id}>
-              <h3>
-                <Link href={`/projects/${project.id}`}>
-                  {project.title}
-                </Link>
-              </h3>
-              <p>{project.summary}</p>
-              <code>{project.stack.join(" / ")}</code>
-              <div className="study-card-links">
-                {project.liveUrl && (
-                  <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                    Live demo <ArrowUpRight size={15} />
-                  </a>
-                )}
-                {project.repoUrl && (
-                  <a href={project.repoUrl} target="_blank" rel="noreferrer">
-                    Source <ArrowUpRight size={15} />
-                  </a>
-                )}
-              </div>
+        <div className="repo-grid home-ai-demo-grid">
+          {demos.map(({ id, title, liveUrl }) => (
+            <article className="repo-card" key={id}>
+              <h3>{title}</h3>
+              {liveUrl && (
+                <a
+                  className="text-link"
+                  href={liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={"Open " + title + " live demo"}
+                >
+                  Live demo <ArrowUpRight size={15} />
+                </a>
+              )}
             </article>
           ))}
         </div>

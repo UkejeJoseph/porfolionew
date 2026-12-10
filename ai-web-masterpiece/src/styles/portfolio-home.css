@@ -611,6 +611,9 @@
 .home-source-section .repo-grid {
   margin-top: 35px;
 }
+.home-source-section .home-ai-demo-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+}
 .home-about {
   display: grid;
   grid-template-columns: 1fr 0.8fr;
